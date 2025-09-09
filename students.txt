@@ -1,0 +1,5 @@
+khalid,98.0,A
+saitama,77.0,C
+simi,70.0,C
+uejirou,66.0,D
+theresa,55.0,E
